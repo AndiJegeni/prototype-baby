@@ -1,0 +1,350 @@
+.projects-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at 10% 10%, #1f2937 0%, #0b1220 45%, #050a14 100%);
+  color: #e5e7eb;
+  padding: 40px;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.projects-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.projects-header p {
+  margin: 8px 0 0;
+  color: rgba(229, 231, 235, 0.75);
+}
+
+.projects-header-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.projects-page button {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.projects-page button.secondary {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.projects-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.source-badge {
+  font-size: 11px;
+  border-radius: 999px;
+  padding: 4px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.source-github {
+  background: rgba(37, 99, 235, 0.2);
+  color: #93c5fd;
+}
+
+.source-blank {
+  background: rgba(16, 185, 129, 0.15);
+  color: #6ee7b7;
+}
+
+.project-repo-link {
+  color: #93c5fd;
+  font-size: 13px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.project-repo-link:hover {
+  text-decoration: underline;
+}
+
+.project-meta {
+  font-size: 12px;
+  color: rgba(229, 231, 235, 0.7);
+}
+
+.project-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.project-card-actions button {
+  flex: 1;
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.12) !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+  color: #fca5a5 !important;
+}
+
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.25) !important;
+}
+
+.projects-state {
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  padding: 24px;
+  color: rgba(229, 231, 235, 0.8);
+  grid-column: 1 / -1;
+}
+
+.projects-error-inline {
+  margin-bottom: 16px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #fecaca;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.projects-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  padding: 20px;
+}
+
+.projects-modal {
+  width: min(560px, 100%);
+  background: #0b1220;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.projects-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.projects-modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.projects-modal-close {
+  background: transparent !important;
+  border: none !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 28px !important;
+  line-height: 1;
+  padding: 0 !important;
+}
+
+.projects-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.projects-modal-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.projects-modal-form input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.projects-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.projects-error-block {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fecaca;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.projects-error-block ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+/* GitHub repos section */
+.github-repos-section {
+  margin-top: 32px;
+}
+
+.github-repos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.github-repos-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.github-repos-search {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  width: 240px;
+}
+
+.github-repos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.repo-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.repo-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.repo-card h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.repo-desc {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(229, 231, 235, 0.6);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.repo-card-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  color: rgba(229, 231, 235, 0.5);
+}
+
+.repo-lang {
+  color: #93c5fd;
+}
+
+.repo-private {
+  background: rgba(234, 179, 8, 0.15) !important;
+  border-color: rgba(234, 179, 8, 0.3) !important;
+  color: #fde68a !important;
+}
+
+.github-connect,
+.github-connected {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.github-connect {
+  background: #24292e !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.github-connect:hover {
+  background: #2f363d !important;
+}
+
+.github-connected {
+  background: rgba(16, 185, 129, 0.12) !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
+  color: #6ee7b7 !important;
+  cursor: default !important;
+  opacity: 1 !important;
+}
+
+@media (max-width: 900px) {
+  .projects-page {
+    padding: 24px;
+  }
+
+  .projects-header {
+    flex-direction: column;
+  }
+}

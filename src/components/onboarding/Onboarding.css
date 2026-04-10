@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+.onboarding-page {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  font-family: 'Space Mono', 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+/* Content container */
+.onboarding-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  text-align: left;
+}
+
+/* Progress indicators */
+.onboarding-progress {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.onboarding-progress-line {
+  width: 48px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  transition: background 0.3s ease;
+}
+
+.onboarding-progress-line.active {
+  background: #ffffff;
+}
+
+.onboarding-title {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 64px 0;
+}
+
+.onboarding-description {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin: 0 0 64px 0;
+}
+
+/* Form */
+.onboarding-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 64px;
+}
+
+.onboarding-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.onboarding-field label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.onboarding-field input {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  letter-spacing: -0.04em;
+}
+
+.onboarding-field input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Actions */
+.onboarding-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.onboarding-btn-primary {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: -0.04em;
+  transition: opacity 0.2s ease;
+}
+
+.onboarding-btn-primary:hover {
+  opacity: 0.8;
+}
+
+.onboarding-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.onboarding-btn-secondary {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: -0.04em;
+  transition: color 0.2s ease;
+}
+
+.onboarding-btn-secondary:hover {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.onboarding-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Error */
+.onboarding-error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-bottom: 16px;
+}

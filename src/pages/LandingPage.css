@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+.landing-page {
+  position: fixed;
+  inset: 0;
+  background: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Space Mono', 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.landing-content {
+  text-align: center;
+}
+
+.landing-title {
+  margin: 0 0 8px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.landing-prototype {
+  color: #ffffff;
+}
+
+.landing-beta {
+  color: #ffffff;
+  margin-left: 12px;
+}
+
+.landing-cta {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: inherit;
+  text-decoration: none;
+  padding: 8px 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  letter-spacing: -0.04em;
+}
+
+.landing-cta:hover {
+  opacity: 0.8;
+}
+
+.landing-cta-secondary {
+  display: block;
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}

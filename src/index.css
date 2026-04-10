@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* Tldraw canvas background color */
+:root {
+  --tl-color-background: #FF0000;
+}
+
+/* Remove text stroke/outline from tldraw text - must be at .tl-container level for specificity */
+.tl-container {
+  --tl-text-outline: 0 0 0 transparent;
+}
+
+/* Direct override for text-shadow on all text elements (higher specificity) */
+.tl-container .tl-text-shape-label,
+.tl-container .tl-text-label,
+.tl-container .tl-text {
+  text-shadow: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Adjust tldraw canvas to account for top bar */
+.tl-canvas {
+  top: 28px !important;
+  height: calc(100% - 28px) !important;
+}
+
+@media (max-width: 768px) {
+  .tl-canvas {
+    top: 28px !important;
+    height: calc(100% - 28px) !important;
+  }
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* Edit mode buttons on HTML shapes */
+.edit-mode-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #141414;
+  border: 1px solid #2f2f2f;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  transition: color 0.2s ease;
+  pointer-events: all;
+}
+
+.edit-mode-button:hover {
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.edit-mode-button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.edit-mode-button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: white;
+  box-shadow: none;
+}
+
+.edit-mode-button.active:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: white;
+  box-shadow: none;
+}
+
+/* Frame label styling - bigger text, closer to frame */
+.tl-frame-heading {
+  font-size: 14px !important;
+  padding-bottom: 4px !important;
+}
+
+/* Custom frame label styling */
+.custom-frame-heading {
+  font-size: 20px !important;
+}
+
+/* Frames: dynamic CSS injection handles custom colors, default is white */
+.tl-frame__body {
+  fill: white;
+}
+
+/* Remove default frame stroke/border */
+.tl-frame rect,
+.tl-frame path,
+.tl-frame svg > rect {
+  stroke: none !important;
+  stroke-width: 0 !important;
+}
+
+/* Alternative selector for frame border */
+[data-shape-type="frame"] rect:not(.tl-frame__body) {
+  stroke: none !important;
+}
+
+/* Ensure custom-frame clips its children */
+.tl-shape[data-shape-type="custom-frame"] .tl-html-container {
+  overflow: hidden !important;
+}
+
+/* Frame labels use TLDraw's default selection styling */
+
+/* Override tldraw toolbar colors to match sidebar */
+.tl-theme__dark {
+  --color-panel: #252525;
+  --color-panel-contrast: #2c2c2c;
+  --color-low: #252525;
+  --color-low-border: #2f2f2f;
+  --tl-color-background: #181818;
+}
+
+/* 
+ * Note: In tldraw, "solid" fill means filled with background color (black in dark mode).
+ * The selected color only affects the stroke/border.
+ * To fill with the selected color, use "semi" fill option instead.
+ */
+
+/* Smooth toolbar resize animation */
+.tlui-toolbar {
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tlui-toolbar__inner {
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: visible;
+}
+
+.tlui-toolbar__tools {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animate toolbar items */
+.tlui-button {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Chat tool wrapper animation */
+.chat-tool-wrapper {
+  display: contents;
+}
+
+.chat-tool-wrapper.visible {
+  animation: toolFadeIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.chat-tool-wrapper.hidden {
+  animation: toolFadeOut 0.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes toolFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes toolFadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+/* Standalone generating indicator (for iterate without chat open) */
+.standalone-generating-indicator {
+  position: fixed;
+  bottom: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #858585;
+  font-size: 13px;
+  z-index: 10001;
+  animation: textPulse 2s ease-in-out infinite;
+}
+
+@keyframes textPulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Visual Edit Mode Indicator */
+.visual-edit-mode-indicator {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #2563eb;
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+  z-index: 99999;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.visual-edit-mode-indicator button {
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.visual-edit-mode-indicator button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+
+/* Ensure modals appear above everything */
+.github-import-overlay,
+.edit-sidebar {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Monaco editor dark theme overrides */
+.monaco-editor .margin {
+  background: #0d0d0d !important;
+}
+
+.monaco-editor .monaco-scrollable-element > .scrollbar > .slider {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.monaco-editor .monaco-scrollable-element > .scrollbar > .slider:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}

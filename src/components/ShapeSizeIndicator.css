@@ -1,0 +1,52 @@
+.shape-size-indicator {
+  position: fixed;
+  background: #4285f4;
+  color: white;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 50;
+}
+
+/* Spacing measurement indicator - Figma-style red/pink */
+.spacing-measurement {
+  background: #f24822;
+  color: white;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 51;
+}
+
+/* Spacing line */
+.spacing-line {
+  background: #f24822;
+  pointer-events: none;
+  z-index: 49;
+}
+
+/* Line end caps - small perpendicular lines */
+.spacing-line-cap {
+  background: #f24822;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.spacing-line-cap.horizontal {
+  width: 1px;
+  height: 8px;
+}
+
+.spacing-line-cap.vertical {
+  width: 8px;
+  height: 1px;
+}
+

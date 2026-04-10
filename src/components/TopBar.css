@@ -1,0 +1,204 @@
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: #141414;
+  border-bottom: 1px solid #2f2f2f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  z-index: 100000;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.top-bar-left,
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  -webkit-app-region: no-drag;
+}
+
+
+.top-bar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: #cccccc;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  pointer-events: auto;
+}
+
+
+/* Icon styling */
+.top-bar-btn img,
+.top-bar-btn svg {
+  width: 14px;
+  height: 14px;
+  opacity: 0.8;
+  transition: opacity 0.1s ease;
+}
+
+.top-bar-btn img {
+  filter: brightness(0) saturate(100%) invert(100%);
+}
+
+.top-bar-btn svg {
+  color: #ffffff;
+  stroke: currentColor;
+}
+
+.top-bar-btn svg rect {
+  fill: currentColor;
+  opacity: 0.8;
+}
+
+.top-bar-btn:hover img,
+.top-bar-btn:hover svg {
+  opacity: 1;
+}
+
+.top-bar-btn:hover svg rect {
+  opacity: 1;
+}
+
+.top-bar-btn-active svg {
+  opacity: 1;
+}
+
+.top-bar-btn-active svg rect {
+  opacity: 1;
+}
+
+.top-bar-btn-small {
+  width: 20px;
+  height: 20px;
+}
+
+.top-bar-btn-small svg {
+  width: 10px;
+  height: 10px;
+  opacity: 0.8;
+  transition: opacity 0.1s ease;
+  stroke: #ffffff;
+}
+
+.top-bar-btn-small:hover svg {
+  opacity: 1;
+}
+
+.top-bar-separator {
+  width: 1px;
+  height: 16px;
+  background: #3c3c3c;
+  margin: 0 4px;
+}
+
+.top-bar-zoom-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 24px;
+  padding: 0 4px;
+  background: transparent;
+  border: none;
+  color: #cccccc;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.1s ease;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  opacity: 0.8;
+}
+
+.top-bar-zoom-display:hover {
+  opacity: 1;
+}
+
+/* Visual Edit Controls */
+.top-bar-edit-count {
+  display: flex;
+  align-items: center;
+  padding: 2px 8px;
+  background: rgba(37, 99, 235, 0.2);
+  border-radius: 4px;
+  color: #60a5fa;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  white-space: nowrap;
+}
+
+.top-bar-undo-btn,
+.top-bar-apply-btn {
+  width: auto !important;
+  padding: 0 10px;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  white-space: nowrap;
+  border-radius: 4px;
+}
+
+.top-bar-undo-btn {
+  background: transparent;
+  border: 1px solid #404040;
+  color: #cccccc;
+}
+
+.top-bar-undo-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #505050;
+  color: #ffffff;
+}
+
+.top-bar-apply-btn {
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  color: #ffffff;
+}
+
+.top-bar-apply-btn:hover:not(:disabled) {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.top-bar-apply-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .top-bar {
+    height: 28px;
+    padding: 0 6px;
+  }
+
+  .top-bar-btn {
+    width: 22px;
+    height: 22px;
+  }
+
+  .top-bar-title {
+    font-size: 11px;
+  }
+  
+  .top-bar-edit-count,
+  .top-bar-undo-btn,
+  .top-bar-apply-btn {
+    font-size: 10px;
+    padding: 0 6px;
+  }
+}
