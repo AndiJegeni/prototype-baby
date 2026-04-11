@@ -1001,6 +1001,52 @@ function App() {
           setEditor(editor)
           editor.user.updateUserPreferences({ colorScheme: 'dark' })
           editor.setStyleForNextShapes(DefaultColorStyle, 'white')
+
+          // Create a starter HTML shape in the center
+          const shapeId = createShapeId('starter-preview')
+          if (!editor.getShape(shapeId)) {
+            editor.createShape({
+              id: shapeId,
+              type: 'html',
+              x: 100,
+              y: 100,
+              props: {
+                w: 1200,
+                h: 800,
+                html: `<!DOCTYPE html>
+<html>
+<head>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f0f; color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.container { text-align: center; padding: 40px; }
+h1 { font-size: 48px; font-weight: 700; margin-bottom: 12px; background: linear-gradient(135deg, #818cf8, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+p { font-size: 18px; color: rgba(255,255,255,0.5); margin-bottom: 32px; }
+.cards { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 24px; width: 200px; text-align: left; transition: border-color 0.2s; cursor: pointer; }
+.card:hover { border-color: rgba(129,140,248,0.5); }
+.card h3 { font-size: 16px; margin-bottom: 8px; }
+.card p { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 0; }
+.badge { display: inline-block; font-size: 11px; padding: 3px 10px; border-radius: 20px; background: rgba(129,140,248,0.15); color: #818cf8; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">prototype-baby</span>
+    <h1>Hello from inside!</h1>
+    <p>Edit this component with the code editor or style panel</p>
+    <div class="cards">
+      <div class="card"><h3>Shapes</h3><p>Draw rectangles, circles, text and more</p></div>
+      <div class="card"><h3>Styles</h3><p>Use the sidebar to tweak styles visually</p></div>
+      <div class="card"><h3>Code</h3><p>Open the code editor to edit HTML/CSS</p></div>
+    </div>
+  </div>
+</body>
+</html>`
+              }
+            })
+            editor.zoomToFit()
+          }
         }}
       />
 
