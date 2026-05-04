@@ -4,8 +4,8 @@
   left: 0;
   right: 0;
   height: 28px;
-  background: #141414;
-  border-bottom: 1px solid #2f2f2f;
+  background: #101010;
+  border-bottom: 1px solid #232323;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -23,6 +23,10 @@
   -webkit-app-region: no-drag;
 }
 
+.top-bar-right {
+  gap: 8px;
+  flex-shrink: 0;
+}
 
 .top-bar-btn {
   display: flex;
@@ -39,8 +43,6 @@
   pointer-events: auto;
 }
 
-
-/* Icon styling */
 .top-bar-btn img,
 .top-bar-btn svg {
   width: 14px;
@@ -126,60 +128,6 @@
   opacity: 1;
 }
 
-/* Visual Edit Controls */
-.top-bar-edit-count {
-  display: flex;
-  align-items: center;
-  padding: 2px 8px;
-  background: rgba(37, 99, 235, 0.2);
-  border-radius: 4px;
-  color: #60a5fa;
-  font-size: 11px;
-  font-weight: 500;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  white-space: nowrap;
-}
-
-.top-bar-undo-btn,
-.top-bar-apply-btn {
-  width: auto !important;
-  padding: 0 10px;
-  font-size: 11px;
-  font-weight: 500;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  white-space: nowrap;
-  border-radius: 4px;
-}
-
-.top-bar-undo-btn {
-  background: transparent;
-  border: 1px solid #404040;
-  color: #cccccc;
-}
-
-.top-bar-undo-btn:hover {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: #505050;
-  color: #ffffff;
-}
-
-.top-bar-apply-btn {
-  background: #2563eb;
-  border: 1px solid #2563eb;
-  color: #ffffff;
-}
-
-.top-bar-apply-btn:hover:not(:disabled) {
-  background: #3b82f6;
-  border-color: #3b82f6;
-}
-
-.top-bar-apply-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .top-bar {
     height: 28px;
@@ -193,12 +141,5 @@
 
   .top-bar-title {
     font-size: 11px;
-  }
-  
-  .top-bar-edit-count,
-  .top-bar-undo-btn,
-  .top-bar-apply-btn {
-    font-size: 10px;
-    padding: 0 6px;
   }
 }

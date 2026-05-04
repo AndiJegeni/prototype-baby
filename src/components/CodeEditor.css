@@ -5,8 +5,8 @@
   bottom: 0;
   width: 50vw;
   min-width: 400px;
-  background: #141414;
-  border-right: 1px solid #2f2f2f;
+  background: #101010;
+  border-right: 1px solid #232323;
   display: flex;
   flex-direction: row;
   z-index: 10001;
@@ -23,12 +23,24 @@
   cursor: col-resize;
   z-index: 10;
   background: transparent;
+}
+
+.code-editor-resize-handle::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 40px;
+  border-radius: 4px;
+  background: transparent;
   transition: background 0.15s ease;
 }
 
-.code-editor-resize-handle:hover,
-.code-editor-resize-handle:active {
-  background: rgba(37, 99, 235, 0.5);
+.code-editor-resize-handle:hover::after,
+.code-editor-resize-handle:active::after {
+  background: #2563eb;
 }
 
 @keyframes slideInLeft {
@@ -45,11 +57,11 @@
   display: flex;
   justify-content: space-between;
   align-items: stretch;
-  background: #141414;
+  background: #101010;
   height: 35px;
   flex-shrink: 0;
   position: relative;
-  border-bottom: 1px solid #2f2f2f;
+  border-bottom: 1px solid #232323;
 }
 
 .code-editor-tabs::after {
@@ -59,7 +71,7 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: #2f2f2f;
+  background: #232323;
   z-index: 1;
 }
 
@@ -99,7 +111,7 @@
 }
 
 .tab:hover {
-  background: #2f2f2f;
+  background: #232323;
   color: rgba(255, 255, 255, 0.8);
 }
 
@@ -108,7 +120,7 @@
 }
 
 .tab.active {
-  background: #141414;
+  background: #101010;
   color: #ffffff;
   position: relative;
   z-index: 2;
@@ -207,7 +219,7 @@
 .code-editor-body {
   flex: 1;
   overflow: hidden;
-  background: #141414;
+  background: #101010;
 }
 
 /* Remove Monaco scrollbar shadows */
@@ -226,33 +238,33 @@
 /* Remove sticky scroll shadows */
 .code-editor-body .editor-sticky-scroll {
   box-shadow: none !important;
-  border-bottom: 1px solid #2f2f2f !important;
+  border-bottom: 1px solid #232323 !important;
 }
 
 /* Reduce left padding on line numbers */
 .code-editor-body .monaco-editor .margin {
   padding-left: 0 !important;
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 .code-editor-body .monaco-editor .margin-view-overlays {
   margin-left: 0 !important;
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 .code-editor-body .monaco-editor .line-numbers {
   padding-left: 8px !important;
   padding-right: 8px !important;
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 /* Force editor content area background */
 .code-editor-body .monaco-editor .monaco-editor-background {
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 .code-editor-body .monaco-editor .view-overlays {
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 .code-editor-body .monaco-editor .current-line {
@@ -260,7 +272,7 @@
 }
 
 .code-editor-body .monaco-editor .view-lines {
-  background: #141414 !important;
+  background: #101010 !important;
 }
 
 .code-editor-body .editor-sticky-scroll-container {
@@ -274,13 +286,13 @@
 /* Activity Bar */
 .code-editor-activity-bar {
   width: 32px;
-  background: #141414;
+  background: #101010;
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 8px 0;
   gap: 4px;
-  border-right: 1px solid #2f2f2f;
+  border-right: 1px solid #232323;
   flex-shrink: 0;
 }
 
@@ -340,8 +352,8 @@
 /* Sidebar */
 .code-editor-sidebar {
   width: 250px;
-  background: #141414;
-  border-right: 1px solid #2f2f2f;
+  background: #101010;
+  border-right: 1px solid #232323;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -493,7 +505,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background: #141414;
+  background: #101010;
 }
 
 /* Breadcrumb */
@@ -502,8 +514,8 @@
   align-items: center;
   gap: 6px;
   padding: 6px 16px;
-  background: #141414;
-  border-bottom: 1px solid #2f2f2f;
+  background: #101010;
+  border-bottom: 1px solid #232323;
   font-size: 12px;
   color: #858585;
   height: 28px;
@@ -550,7 +562,7 @@
   color: #ffffff;
   font-size: 12px;
   padding: 0 12px;
-  border-top: 1px solid #2f2f2f;
+  border-top: 1px solid #232323;
   flex-shrink: 0;
 }
 
@@ -596,8 +608,8 @@
 
 /* Pending diffs */
 .code-editor-diffs {
-  border-top: 1px solid #2f2f2f;
-  background: #141414;
+  border-top: 1px solid #232323;
+  background: #101010;
   max-height: 200px;
   overflow-y: auto;
 }
@@ -608,7 +620,7 @@
   font-weight: 600;
   color: #888;
   background: #151515;
-  border-bottom: 1px solid #2f2f2f;
+  border-bottom: 1px solid #232323;
   position: sticky;
   top: 0;
 }
@@ -625,7 +637,7 @@
   align-items: center;
   gap: 12px;
   padding: 8px 12px;
-  background: #141414;
+  background: #101010;
   border-radius: 6px;
 }
 

@@ -7,7 +7,7 @@
   width: 240px;
   overflow-y: auto;
   overflow-x: visible;
-  background: #252525;
+  background: #121212;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 11px;
   color: #fff;
@@ -58,7 +58,7 @@
 
 .fsp-name-input {
   width: 100%;
-  background: #333333;
+  background: #222222;
   border: 1px solid #0d99ff;
   border-radius: 4px;
   color: #fff;
@@ -149,7 +149,7 @@
 /* ===== BUTTON GROUP ===== */
 .fsp-button-group {
   display: flex;
-  background: #333333;
+  background: #222222;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -174,7 +174,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #888;
@@ -279,7 +279,7 @@
   align-items: center;
   flex: 1;
   min-width: 0;
-  background: #333333;
+  background: #222222;
   border-radius: 4px;
   padding: 0 8px;
   height: 28px;
@@ -360,7 +360,7 @@
   width: 48px !important;
   flex: none !important;
   text-align: center;
-  background: #333333;
+  background: #222222;
   border-radius: 6px;
   padding: 0 8px;
   height: 28px;
@@ -602,7 +602,7 @@
   justify-content: space-between;
   padding: 0 8px;
   height: 32px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #fff;
@@ -659,7 +659,7 @@
 }
 
 .fsp-dropdown-item:hover {
-  background: #333333;
+  background: #222222;
   color: #fff;
 }
 
@@ -681,7 +681,7 @@
 .fsp-text-align-btn {
   padding: 4px 12px;
   height: 26px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #999;
@@ -733,7 +733,7 @@
   width: 260px;
   max-height: calc(100vh - 400px);
   overflow-y: auto;
-  background: #252525;
+  background: #121212;
   border-radius: 8px;
   padding: 12px;
   box-shadow: -4px 4px 24px rgba(0, 0, 0, 0.4);
@@ -752,7 +752,7 @@
 
 .color-picker-toggle {
   display: flex;
-  background: #333333;
+  background: #222222;
   border-radius: 6px;
   padding: 2px;
   gap: 2px;
@@ -1081,7 +1081,7 @@
   width: 260px;
   height: 420px;
   max-height: calc(100vh - 220px);
-  background: #252525;
+  background: #121212;
   border: 1px solid #2f2f2f;
   border-radius: 8px;
   box-shadow: -4px 4px 24px rgba(0, 0, 0, 0.4);
@@ -1260,7 +1260,7 @@
   justify-content: space-between;
   padding: 8px 16px;
   border-bottom: 1px solid #2f2f2f;
-  background: #252525;
+  background: #121212;
 }
 
 .fsp-edit-count {
@@ -1276,7 +1276,7 @@
 
 .fsp-edit-btn {
   padding: 4px 10px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #fff;
@@ -1336,7 +1336,7 @@
   display: flex;
   padding: 8px 16px 8px;
   border-bottom: 1px solid #2f2f2f;
-  background: #252525;
+  background: #121212;
   gap: 2px;
 }
 
@@ -1479,7 +1479,7 @@
 
 .fsp-fill-type-toggle {
   display: flex;
-  background: #333333;
+  background: #222222;
   border-radius: 6px;
   padding: 2px;
   gap: 2px;
@@ -1613,7 +1613,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #333333;
+  background: #222222;
   border: 2px solid #444;
   position: relative;
   cursor: pointer;
@@ -1638,7 +1638,7 @@
 
 .gradient-angle-input {
   width: 50px;
-  background: #333333;
+  background: #222222;
   border: 1px solid transparent;
   border-radius: 6px;
   color: #fff;
@@ -1702,7 +1702,7 @@
 }
 
 .gradient-add-stop-btn:hover {
-  background: #333333;
+  background: #222222;
 }
 
 .gradient-add-stop-btn:hover img {
@@ -1744,7 +1744,7 @@
 
 .gradient-stop-position input {
   width: 36px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #fff;
@@ -1793,7 +1793,7 @@
 
 .gradient-stop-hex {
   width: 58px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #fff;
@@ -1818,7 +1818,7 @@
 
 .gradient-stop-opacity input {
   width: 36px;
-  background: #333333;
+  background: #222222;
   border: none;
   border-radius: 4px;
   color: #fff;
@@ -1933,7 +1933,7 @@
   top: 200px;
   width: 280px;
   max-height: calc(100vh - 240px);
-  background: #252525;
+  background: #121212;
   border-radius: 8px;
   border: 1px solid #2f2f2f;
   box-shadow: -4px 4px 24px rgba(0, 0, 0, 0.5);
