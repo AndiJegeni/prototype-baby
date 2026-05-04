@@ -1,8 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
 
-/* Tldraw canvas background color */
 :root {
-  --tl-color-background: #FF0000;
+  --agent-sidebar-w: 380px;
 }
 
 /* Remove text stroke/outline from tldraw text - must be at .tl-container level for specificity */
@@ -69,8 +68,8 @@ code {
   width: 40px;
   height: 40px;
   border-radius: 8px;
-  background: #141414;
-  border: 1px solid #2f2f2f;
+  background: #101010;
+  border: 1px solid #232323;
   color: rgba(255, 255, 255, 0.8);
   cursor: pointer;
   display: flex;
@@ -142,12 +141,12 @@ code {
 /* Frame labels use TLDraw's default selection styling */
 
 /* Override tldraw toolbar colors to match sidebar */
-.tl-theme__dark {
-  --color-panel: #252525;
-  --color-panel-contrast: #2c2c2c;
-  --color-low: #252525;
-  --color-low-border: #2f2f2f;
-  --tl-color-background: #181818;
+.tl-container.tl-theme__dark {
+  --color-panel: #121212;
+  --color-panel-contrast: #232323;
+  --color-low: #121212;
+  --color-low-border: #232323;
+  --color-background: #202020;
 }
 
 /* 

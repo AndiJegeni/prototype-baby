@@ -945,13 +945,9 @@ function App() {
     InFrontOfTheCanvas: () => (
       <>
         <TopBar
-          onOpenSettings={() => setShowAccount(true)}
-          onOpenTrash={() => {
-            console.log('Open trash')
-          }}
           onToggleSidebar={() => {
             setIsSidebarOpen(prev => !prev)
-            setIsChatMode(false) // Close chat toolbar when opening sidebar
+            setIsChatMode(false)
           }}
           isSidebarOpen={isSidebarOpen}
           stateRef={stateRef}
